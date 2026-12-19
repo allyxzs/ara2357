@@ -14,7 +14,9 @@ Santuários antigos; complexos religiosos monumentais; lugares de culto vivos.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2357/actions).
 
